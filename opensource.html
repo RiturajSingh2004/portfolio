@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Open Source | Rituraj Singh</title>
+    <meta
+      name="description"
+      content="External open-source Pull Requests by Rituraj Singh with live review status markers (✓ accepted, ✗ rejected, - not yet reviewed) and direct PR links."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Geist:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="wrap">
+        <a class="brand" href="index.html">Rituraj Singh<i>.</i></a>
+        <div class="nav-right">
+          <div class="l" id="nl">
+            <a href="index.html#experience">Experience</a>
+            <a href="projects.html">Projects</a>
+            <a class="on" href="opensource.html">Open Source</a>
+            <a href="index.html#research">Research</a>
+            <a href="writing.html">Writing</a>
+            <a href="gallery.html">Gallery</a>
+          </div>
+          <div class="resume-menu" data-resume-menu>
+            <button
+              type="button"
+              class="nav-resume"
+              data-resume-trigger
+              aria-haspopup="menu"
+              aria-expanded="false"
+            >
+              Resume ▾
+            </button>
+          </div>
+          <button
+            type="button"
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-label="Toggle navigation menu"
+            aria-controls="nl"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <main id="top">
+      <div class="wrap">
+        <section class="sec pagehead" id="opensource">
+          <div class="eyebrow">Upstream Contributions</div>
+          <h2 class="big" style="margin-top: 12px">Open Source Pull Requests</h2>
+          <p class="lede">
+            External pull requests across LLM serving, C++/Python bindings,
+            security documentation, and MCP registries — tracked with explicit
+            review markers and direct GitHub links.
+          </p>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 8px">
+            <button type="button" class="more" id="pr-sync" style="margin-top: 0">
+              ↻ Sync Live GitHub Status
+            </button>
+            <a
+              class="more"
+              style="margin-top: 0"
+              href="https://github.com/pulls?q=is%3Apr+author%3ARiturajSingh2004+-user%3ARiturajSingh2004"
+              target="_blank"
+              rel="noopener"
+              >All PRs on GitHub ↗</a
+            >
+          </div>
+
+          <div class="pr-stats">
+            <div class="pr-stat">
+              <strong id="st-total">–</strong>
+              <span>Total External PRs</span>
+            </div>
+            <div class="pr-stat s-acc">
+              <strong>✓ <span id="st-accepted">–</span></strong>
+              <span>Accepted / Merged</span>
+            </div>
+            <div class="pr-stat s-pen">
+              <strong>- <span id="st-pending">–</span></strong>
+              <span>Not Yet Reviewed</span>
+            </div>
+            <div class="pr-stat s-rej">
+              <strong>✗ <span id="st-rejected">–</span></strong>
+              <span>Rejected / Closed</span>
+            </div>
+          </div>
+
+          <div class="proj-toolbar">
+            <div class="tabs" role="group" aria-label="Filter PRs by status">
+              <button data-pr-filter="all" aria-pressed="true">All</button>
+              <button data-pr-filter="accepted" aria-pressed="false">✓ Accepted</button>
+              <button data-pr-filter="pending" aria-pressed="false">- Not Reviewed</button>
+              <button data-pr-filter="rejected" aria-pressed="false">✗ Rejected</button>
+            </div>
+            <div class="search-box">
+              <input
+                type="search"
+                id="pr-search"
+                class="search-input"
+                placeholder="Search repo, PR #, topic..."
+                aria-label="Search pull requests"
+              />
+            </div>
+          </div>
+
+          <div class="pr-legend">
+            <span><i class="pr-pill-sym st-accepted">✓</i> Accepted</span>
+            <span><i class="pr-pill-sym st-rejected">✗</i> Rejected</span>
+            <span><i class="pr-pill-sym st-pending">-</i> Not Yet Reviewed</span>
+          </div>
+
+          <div id="pr-list"></div>
+
+          <div style="margin-top: 56px">
+            <div class="eyebrow">Proposals &amp; GSoC</div>
+            <h2 class="big" style="margin-top: 10px; font-size: clamp(28px, 3.6vw, 40px)">
+              Upstream Submissions
+            </h2>
+            <div class="upstream-grid" id="upstream-list"></div>
+          </div>
+
+          <a class="back" href="index.html">← Back to home</a>
+        </section>
+      </div>
+    </main>
+
+    <div class="wrap">
+      <footer>
+        <span>RITTURAJ2004 AT GMAIL DOT COM</span>
+        <span>© 2026 Rituraj Singh</span>
+      </footer>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

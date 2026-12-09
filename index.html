@@ -1,0 +1,708 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Rituraj Singh — AI Systems, Distributed Infra &amp; Security</title>
+    <meta
+      name="description"
+      content="Rituraj Singh engineers low-latency LLM serving systems, Go distributed gateways, governed MCP semantic layers, hybrid RAG, and AI security infrastructure."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Geist:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="wrap">
+        <a class="brand" href="#top">Rituraj Singh<i>.</i></a>
+        <div class="nav-right">
+          <div class="l" id="nl">
+            <a href="#experience">Experience</a>
+            <a href="#pubs">Projects</a>
+            <a href="opensource.html">Open Source</a>
+            <a href="#research">Research</a>
+            <a href="#writing">Writing</a>
+            <a href="gallery.html">Gallery</a>
+          </div>
+          <div class="resume-menu" data-resume-menu>
+            <button
+              type="button"
+              class="nav-resume"
+              data-resume-trigger
+              aria-haspopup="menu"
+              aria-expanded="false"
+            >
+              Resume ▾
+            </button>
+          </div>
+          <button
+            type="button"
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-label="Toggle navigation menu"
+            aria-controls="nl"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <main id="top">
+      <div class="wrap hero-fold">
+        <!-- ========== HERO ========== -->
+        <header class="hero">
+          <div>
+            <div class="status-pill">
+              <span class="status-dot"></span>
+              <span>AI Systems &amp; Distributed Infra · Bangalore</span>
+            </div>
+            <h1>
+              Hi, I'm Rituraj. I build <em>AI systems</em> that hold up in
+              production.
+            </h1>
+            <svg
+              class="swoosh"
+              viewBox="0 0 430 14"
+              preserveAspectRatio="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M2 9 C90 3 250 2 428 7"
+                fill="none"
+                stroke="#d94b32"
+                stroke-width="2.5"
+                stroke-linecap="round"
+              />
+            </svg>
+            <div class="type" data-typing></div>
+            <p>
+              I engineer low-latency LLM serving engines, pure-stdlib Go
+              distributed gateways &amp; Raft consensus stores, certification-gated
+              MCP semantic layers, and adversarially hardened AI security
+              platforms—pursuing a dual degree in B.E. CSE (AI) at DSATM
+              (CGPA 8.9) and B.S. Data Science at IIT Madras.
+            </p>
+            <div class="hero-ctas">
+              <div class="resume-menu" data-resume-menu>
+                <button
+                  type="button"
+                  class="cta"
+                  data-resume-trigger
+                  aria-haspopup="menu"
+                  aria-expanded="false"
+                >
+                  Resume <span class="arrow">▾</span>
+                </button>
+              </div>
+              <a class="cta" href="#pubs"
+                >Explore 15 Systems <span class="arrow">→</span></a
+              >
+              <a class="cta" href="opensource.html"
+                >Open Source PRs <span class="arrow">→</span></a
+              >
+              <a
+                class="cta"
+                href="https://github.com/RiturajSingh2004"
+                target="_blank"
+                rel="noopener"
+                >GitHub <span class="arrow">→</span></a
+              >
+            </div>
+          </div>
+
+          <div class="stage">
+            <img class="mandala" src="mandala.png" alt="" />
+            <div
+              class="deck"
+              id="deck"
+              role="button"
+              tabindex="0"
+              aria-label="Click to flip through 4 photos"
+            >
+              <div class="pc" style="background: #e9ddcf">
+                <img
+                  src="assets/hero/pizzzzza.png"
+                  alt="Rituraj Singh with wood-fired pizza"
+                  style="object-position: 50% 42%"
+                  draggable="false"
+                />
+              </div>
+              <div class="pc" style="background: #dce3d3">
+                <img
+                  src="assets/hero/jett.jpeg"
+                  alt="Rituraj Singh in front of a MiG fighter jet"
+                  style="object-position: 46% 35%"
+                  draggable="false"
+                />
+              </div>
+              <div class="pc" style="background: #e5ded4">
+                <img
+                  src="assets/hero/image-wm.png"
+                  alt="Portrait of Rituraj Singh"
+                  style="object-position: 50% 24%"
+                  draggable="false"
+                />
+              </div>
+              <div class="pc" style="background: #f3c5b8">
+                <img
+                  src="assets/hero/karatekid.jpeg"
+                  alt="Rituraj Singh receiving a karate certificate and medal"
+                  style="object-position: 50% 26%"
+                  draggable="false"
+                />
+              </div>
+              <button class="again" id="again" hidden>↻ Again</button>
+            </div>
+            <div class="cap">hello from Bangalore ♡</div>
+          </div>
+        </header>
+
+        <!-- ========== VERIFIED BENCHMARK SIGNAL STRIP ========== -->
+        <div class="signal-strip" aria-label="Verified engineering benchmarks">
+          <div class="signal-card">
+            <div class="signal-val">3.52<i>×</i></div>
+            <div class="signal-lbl">mini-vllm CUDA Graph decode · 396.8 tok/s</div>
+          </div>
+          <div class="signal-card">
+            <div class="signal-val">86.5<i>%</i></div>
+            <div class="signal-lbl">Go AI Gateway prefix hit · 99.0% kill -9</div>
+          </div>
+          <div class="signal-card">
+            <div class="signal-val">100<i>%</i></div>
+            <div class="signal-lbl">ARTH SemLayer tuned eval · 0 wrong held-out</div>
+          </div>
+          <div class="signal-card">
+            <div class="signal-val">0.0<i>%</i></div>
+            <div class="signal-lbl">AgentRedTeam ASR (down from 92.5%)</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ========== EXPERIENCE & EDUCATION ========== -->
+      <div class="sage">
+        <section class="time" id="experience">
+          <div class="wrap">
+            <div class="xl"><i></i>Experience</div>
+            <h2>The current chapter,<br />and the ones that led here.</h2>
+            <div class="seg" role="tablist">
+              <button role="tab" id="tw" aria-selected="true">Work</button>
+              <button role="tab" id="te" aria-selected="false">Education</button>
+            </div>
+
+            <div class="tp" id="pw">
+              <div class="ex">
+                <span class="dot"></span>
+                <div class="eyebrow lb">Now</div>
+                <h3>AI Systems &amp; Open Source</h3>
+                <div class="pills">
+                  <span>OWASP PR #3152 Merged ✓</span><span>Go 1.22</span><span>PyTorch &amp; CUDA</span
+                  ><span>MCP</span><span>GCP</span>
+                </div>
+                <h4>Systems builder, open-source contributor &amp; researcher</h4>
+                <div class="d">2025 – Present · Bangalore</div>
+                <ul>
+                  <li>
+                    <strong>First merged PR in a major open-source repo (34k+ ★):</strong>
+                    merged
+                    <a
+                      href="https://github.com/OWASP/CheatSheetSeries/pull/3152"
+                      target="_blank"
+                      rel="noopener"
+                      style="text-decoration: underline; text-underline-offset: 3px"
+                      ><code>OWASP/CheatSheetSeries</code> #3152</a
+                    >
+                    (<code>✓ Merged</code>) — replaced broken AST links with verified
+                    OWASP primary sources and hardened cross-origin
+                    <code>postMessage</code> origin-check guidance.
+                  </li>
+                  <li>
+                    <strong>6 open upstream PRs under review:</strong>
+                    <code>wjakob/nanobind</code> (#1471),
+                    <code>nokia-applied-research/AnyJev</code> (#23),
+                    <code>punkpeye/awesome-mcp-servers</code> (#20974),
+                    <code>datawhalechina/zero-to-sglang</code> (#132),
+                    <code>WilsonZheng0327/learning-sglang</code> (#4), and
+                    <code>atlas-bear/osint-tools</code> (#21) —
+                    <a
+                      href="opensource.html"
+                      style="color: var(--red); font-weight: 500"
+                      >live PR tracker →</a
+                    >
+                  </li>
+                  <li>
+                    Shipped <code>mini-vllm</code>, Prefix-Aware Go AI Gateway,
+                    <code>arth-semlayer</code> (PyPI), and an 8-project isolated
+                    GCP cloud &amp; agentic suite.
+                  </li>
+                </ul>
+              </div>
+
+              <div class="ex">
+                <span class="dot"></span>
+                <div class="eyebrow lb">Internship</div>
+                <h3>Spaceborn</h3>
+                <div class="pills">
+                  <span>FastAPI</span><span>Q-LoRA</span
+                  ><span>LLM Guardrails</span><span>A* / D* Lite</span>
+                </div>
+                <h4>AI/ML &amp; LLM Intern</h4>
+                <div class="d">Mar 2026 – Jul 2026 · Bangalore</div>
+                <ul>
+                  <li>
+                    Built a FastAPI service serving fine-tuned LLMs at
+                    <strong>150 req/s (p95 95 ms)</strong>, plus the Q-LoRA
+                    fine-tuning pipeline behind it.
+                  </li>
+                  <li>
+                    Designed a schema and validator layer that cut invalid LLM
+                    outputs by <strong>72% across 3,200 test prompts</strong>.
+                  </li>
+                  <li>
+                    Built multi-drone routing logic and A* / D* Lite path
+                    planning on a 4D temporal map with real-time obstacle
+                    avoidance (MVP2); delivered MVP1 and was promoted to the
+                    core AI/LLM engineering team.
+                  </li>
+                </ul>
+              </div>
+
+              <div class="ex">
+                <span class="dot"></span>
+                <div class="eyebrow lb">GSoC 2025</div>
+                <h3>Google Summer of Code — OpenCV Submission</h3>
+                <div class="pills">
+                  <span>C++</span><span>CUDA</span><span>SIMD</span
+                  ><span>Pybind11</span><span>OpenCV DNN</span>
+                </div>
+                <h4>Native DNN LLM Tokenizer</h4>
+                <div class="d">May 2025 – Sep 2025 · Remote</div>
+                <ul>
+                  <li>
+                    Submitted OpenCV's first native C++/CUDA LLM tokenizer
+                    framework (7 algorithms: BPE, WordPiece, Unigram,
+                    SentencePiece, TikToken, HF, script-adaptive) with Pybind11
+                    bindings, hitting <strong>4–5× Hugging Face throughput</strong>
+                    on multilingual batches.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tp" id="pe" hidden>
+              <div class="ex">
+                <span class="dot"></span>
+                <div class="eyebrow lb">2023 – 2027</div>
+                <h3>Dayananda Sagar Academy of Technology &amp; Management</h3>
+                <div class="pills">
+                  <span>CGPA 8.9 / GPA 3.56</span><span>CSE (AI)</span>
+                </div>
+                <h4>B.E. Computer Science and Engineering (Artificial Intelligence)</h4>
+                <div class="d" style="margin-bottom: 36px">Bangalore, India</div>
+              </div>
+
+              <div class="ex">
+                <span class="dot"></span>
+                <div class="eyebrow lb">2024 – 2027</div>
+                <h3>Indian Institute of Technology Madras (IITM)</h3>
+                <div class="pills">
+                  <span>Dual Degree</span><span>Data Science</span>
+                </div>
+                <h4>B.S. Data Science and Applications</h4>
+                <div class="d" style="margin-bottom: 36px">Chennai, India</div>
+              </div>
+
+              <div class="ex">
+                <span class="dot"></span>
+                <div class="eyebrow lb">Certifications</div>
+                <h3>Cloud, AI Infrastructure &amp; Community</h3>
+                <div class="pills">
+                  <span>Oracle GenAI Professional</span>
+                  <span>NVIDIA AI Infrastructure</span>
+                  <span>Docker Foundations</span>
+                  <span>PySpark</span>
+                </div>
+                <h4>Mentor (GSSoC 2025) · Core Member (Maker Space DSATM &amp; GDG IITM)</h4>
+                <div class="d" style="margin-bottom: 20px">Verified Credentials</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ========== FEATURE CARD: SURGE HACKATHON WINNER ========== -->
+      <div class="wrap">
+        <div class="feat">
+          <div class="slide">
+            <div class="o">LUMINAX 2k25 · 1ST PLACE</div>
+            <b>Surge: <i>Real-time</i> Environmental Monitoring</b>
+            <small>AQI &amp; WQI telemetry · live maps · AI forecasting</small>
+            <div class="o">Open on GitHub →</div>
+          </div>
+          <div>
+            <div class="tags">
+              <span>LUMINAX 2k25</span><span>Hackathon</span><span>Winner</span>
+            </div>
+            <span class="eyebrow">Recognition</span>
+            <h3>Surge: Environmental Monitoring</h3>
+            <p>
+              Built a real-time air and water quality monitoring system with
+              interactive geographic overlays and predictive anomaly alerts —
+              winning 1st place at the LUMINAX 2k25 Hackathon.
+            </p>
+            <a
+              class="cta"
+              href="https://github.com/RiturajSingh2004"
+              target="_blank"
+              rel="noopener"
+              >View on GitHub <span class="arrow">→</span></a
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- ========== PROJECTS WITH REPOSITORY ARCHITECTURE DIAGRAMS ========== -->
+      <section class="sec" id="pubs" style="padding-top: 24px">
+        <div class="wrap">
+          <div class="eyebrow">Flagship Systems</div>
+          <h2 class="big" style="margin-top: 10px">Projects &amp; Architectures</h2>
+          <p class="lede">
+            Every system below includes its verified benchmarks and the
+            <b>repository architecture diagram</b> — click any diagram to expand
+            at full resolution.
+          </p>
+
+          <div class="proj-toolbar">
+            <div class="tabs" role="group" aria-label="View">
+              <button data-v="sel" aria-pressed="true">Selected (6)</button>
+              <button data-v="date" aria-pressed="false">All by Date</button>
+              <button data-v="topic" aria-pressed="false">All by Topic</button>
+            </div>
+            <div class="search-box">
+              <input
+                type="search"
+                id="proj-search"
+                class="search-input"
+                placeholder="Filter stack, repo, metric..."
+                aria-label="Filter projects"
+              />
+              <span class="proj-count" id="proj-count"></span>
+            </div>
+          </div>
+
+          <div id="list" data-default="sel"></div>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 14px">
+            <a class="more" href="projects.html"
+              >Browse all 15 systems <span class="arrow">→</span></a
+            >
+            <a class="more" href="opensource.html"
+              >View Open Source PRs <span class="arrow">→</span></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== RESEARCH & FULL-STACK SYSTEMS MAP ========== -->
+      <section class="sec" id="research">
+        <div class="wrap">
+          <div class="eyebrow">Systems Stack &amp; Research</div>
+          <h2 class="big" style="margin-top: 10px">Research &amp; Focus Areas</h2>
+          <p class="lede">
+            I engineer across the full stack of <b>low-latency</b>,
+            <b>governed</b>, and <b>adversarially resilient</b> AI systems —
+            from GPU KV-cache blocks to distributed gateways and security
+            boundaries.
+          </p>
+
+          <div class="rgrid">
+            <div class="rc">
+              <span class="n">01</span>
+              <div class="hd">
+                <svg
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  stroke="#171612"
+                  stroke-width="1.35"
+                >
+                  <rect x="2" y="1.5" width="12" height="9" />
+                  <rect x="4" y="3.5" width="8" height="5" />
+                  <path d="M6 5.5v1M10 5.5v1M6 7.3h4" stroke-width="1" />
+                  <rect x="1.5" y="12" width="13" height="2.5" />
+                  <path d="M4 13.3h1.5M10 13.3h2.5" stroke-width="1" />
+                </svg>
+                <h3>Context &amp; Agents</h3>
+              </div>
+              <div class="sub">MCP · Hybrid RAG</div>
+              <ul>
+                <li>
+                  <a href="#arth-semlayer">ARTH SemLayer <span>→</span></a>
+                </li>
+                <li>
+                  <a href="#coginfera">CogInfera v2 <span>→</span></a>
+                </li>
+                <li>
+                  <a href="#finchain-intelligence">FinChain (FIN) <span>→</span></a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="link">
+              <span>query</span><i class="ar"></i><i class="ar l"></i
+              ><span>grounded</span>
+            </div>
+
+            <div class="rc">
+              <span class="n">02</span>
+              <div class="hd">
+                <svg
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  stroke="#171612"
+                  stroke-width="1.35"
+                >
+                  <rect x="3" y="3" width="10" height="10" />
+                  <path
+                    d="M6 1v2M10 1v2M6 13v2M10 13v2M1 6h2M1 10h2M13 6h2M13 10h2"
+                  />
+                  <rect x="6" y="6" width="4" height="4" fill="#171612" />
+                </svg>
+                <h3>Inference &amp; Systems</h3>
+              </div>
+              <div class="sub">CUDA · Go · Consensus</div>
+              <ul>
+                <li>
+                  <a href="#mini-vllm">mini-vllm <span>→</span></a>
+                </li>
+                <li>
+                  <a href="#prefix-aware-ai-gateway">Prefix AI Gateway <span>→</span></a>
+                </li>
+                <li>
+                  <a href="#raft-kv">Raft-KV <span>→</span></a>
+                </li>
+                <li>
+                  <a href="#opencv-llm-tokenizer">OpenCV Tokenizer <span>→</span></a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="link">
+              <span>tokens</span><i class="ar"></i><i class="ar l"></i
+              ><span>verified</span>
+            </div>
+
+            <div class="rc">
+              <span class="n">03</span>
+              <div class="hd">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#171612"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  style="shape-rendering: geometricPrecision"
+                >
+                  <path
+                    d="M5.8 18H18.4A5 5 0 0 0 19 8.2A6 6 0 0 0 7.4 7.2A5.6 5.6 0 0 0 5.8 18Z"
+                  />
+                  <path
+                    d="M18 12.2L22.2 13.8V17.4C22.2 20 20.3 21.6 18 22.6C15.7 21.6 13.8 20 13.8 17.4V13.8Z"
+                    fill="#fffefa"
+                  />
+                  <path
+                    d="M16.7 17.2V16.2A1.3 1.3 0 0 1 19.3 16.2V17.2"
+                    stroke-width="1.5"
+                  />
+                  <rect
+                    x="15.8"
+                    y="17.1"
+                    width="4.4"
+                    height="3"
+                    rx="0.65"
+                    fill="#171612"
+                    stroke="none"
+                  />
+                  <circle
+                    cx="18"
+                    cy="18.6"
+                    r="0.52"
+                    fill="#fffefa"
+                    stroke="none"
+                  />
+                </svg>
+                <h3>Security &amp; Cloud</h3>
+              </div>
+              <div class="sub">Red-Team · OPA · GCP</div>
+              <ul>
+                <li>
+                  <a href="#agent-red-team">AgentRedTeam <span>→</span></a>
+                </li>
+                <li>
+                  <a href="#laws-n-lookups">Laws N' Lookups <span>→</span></a>
+                </li>
+                <li>
+                  <a href="#zero-day-exploit-bounty-marketplace">ZDM Arena <span>→</span></a>
+                </li>
+                <li>
+                  <a href="#gcp-cloud-suite">GCP 8-Project Suite <span>→</span></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="paper-banner">
+            <div>
+              <div class="eyebrow">Published Research · ICST 2026</div>
+              <strong>Style-Consistent Motion Transfer from Walking to Arbitrary Actions</strong>
+              <span>International Conference on Intelligent Computing and Sustainable Technologies · Ref: SCRS/ICST 2026/PC/263</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== WRITING ========== -->
+      <section class="sec" id="writing" style="background: var(--paper)">
+        <div class="wrap">
+          <div class="eyebrow">Latest writing</div>
+          <h2 class="big" style="margin-top: 12px">
+            Notes from building things.
+          </h2>
+          <a
+            class="cta"
+            href="https://x.com/ritur4jsingh/articles"
+            target="_blank"
+            rel="noopener"
+            >Read all articles on X <span class="arrow">→</span></a
+          >
+          <div class="wr">
+            <a
+              class="card sage"
+              href="https://x.com/ritur4jsingh/status/2104509594013925628"
+              target="_blank"
+              rel="noopener"
+              ><div>
+                <span class="eyebrow">01</span>
+                <div class="t">
+                  <span>Python + C++</span><span>Article on X</span>
+                </div>
+                <h3>GIL Management</h3>
+                <p>
+                  Explicitly acquiring and releasing the Python Global
+                  Interpreter Lock (<code>py::gil_scoped_release</code>) to
+                  achieve true C++ multithreading.
+                </p>
+              </div>
+              <span class="go">→</span></a
+            >
+            <a
+              class="card ink"
+              href="https://x.com/ritur4jsingh/status/2101954780805640461"
+              target="_blank"
+              rel="noopener"
+              ><div>
+                <span class="eyebrow" style="color: #f08b72">02</span>
+                <div class="t">
+                  <span>Python + C++</span><span>Article on X</span>
+                </div>
+                <h3>NumPy/C++ Integration</h3>
+                <p>
+                  Zero-copy passing of <code>numpy.ndarray</code> memory buffers
+                  directly into native C++ arrays without interpreter overhead.
+                </p>
+              </div>
+              <span class="go">→</span></a
+            >
+            <a
+              class="card"
+              href="https://x.com/ritur4jsingh/status/2092307117508276429"
+              target="_blank"
+              rel="noopener"
+              ><div>
+                <span class="eyebrow">03</span>
+                <div class="t">
+                  <span>PyTorch + FAISS</span><span>Deep Dive</span>
+                </div>
+                <h3>pybind11 &amp; STL Gotchas</h3>
+                <p>
+                  How PyTorch &amp; FAISS quietly run C++ under Python — and why
+                  <code>std::vector&lt;YourClass&gt;</code> breaks silently.
+                </p>
+              </div>
+              <span class="go">→</span></a
+            >
+          </div>
+          <a class="more" href="writing.html"
+            >More writing <span class="arrow">→</span></a
+          >
+        </div>
+      </section>
+
+      <!-- ========== CLOSING STATEMENT ========== -->
+      <section class="close" id="connect">
+        <div class="wrap">
+          <div class="cw">
+            <h2 class="fit l1"><span>Eat Sleep Repeat</span></h2>
+            <div class="fit l2"><span>Automate. Optimize.</span></div>
+            <div class="soc">
+              <a
+                href="https://github.com/RiturajSingh2004"
+                target="_blank"
+                rel="noopener"
+                aria-label="GitHub"
+                ><svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"
+                  /></svg
+              ></a>
+              <a
+                href="https://linkedin.com/in/riturajsingh2004"
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn"
+                ><svg viewBox="0 0 24 24">
+                  <path
+                    d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"
+                  /></svg
+              ></a>
+              <a
+                href="https://x.com/ritur4jsingh"
+                target="_blank"
+                rel="noopener"
+                aria-label="X"
+                ><svg viewBox="0 0 24 24">
+                  <path
+                    d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.4l-5.8-7.58-6.63 7.58H.49l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93Zm-1.29 19.5h2.04L6.48 3.24H4.3l13.31 17.41Z"
+                  /></svg
+              ></a>
+            </div>
+            <button
+              class="dotb"
+              aria-label="Back to top"
+              onclick="scrollTo({ top: 0, behavior: 'smooth' })"
+            ></button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="wrap">
+      <footer>
+        <span>RITTURAJ2004 AT GMAIL DOT COM</span>
+        <span>© 2026 Rituraj Singh</span>
+      </footer>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

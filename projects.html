@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Projects | Rituraj Singh</title>
+    <meta
+      name="description"
+      content="All 15 AI systems, distributed backends, governed MCP pipelines, and security platforms built by Rituraj Singh with full repository architecture diagrams."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Geist:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="wrap">
+        <a class="brand" href="index.html">Rituraj Singh<i>.</i></a>
+        <div class="nav-right">
+          <div class="l" id="nl">
+            <a href="index.html#experience">Experience</a>
+            <a class="on" href="projects.html">Projects</a>
+            <a href="opensource.html">Open Source</a>
+            <a href="index.html#research">Research</a>
+            <a href="writing.html">Writing</a>
+            <a href="gallery.html">Gallery</a>
+          </div>
+          <div class="resume-menu" data-resume-menu>
+            <button
+              type="button"
+              class="nav-resume"
+              data-resume-trigger
+              aria-haspopup="menu"
+              aria-expanded="false"
+            >
+              Resume ▾
+            </button>
+          </div>
+          <button
+            type="button"
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-label="Toggle navigation menu"
+            aria-controls="nl"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <main id="top">
+      <div class="wrap">
+        <section class="sec pagehead" id="pubs">
+          <div class="eyebrow">Complete Systems Archive</div>
+          <h2 class="big" style="margin-top: 12px">Projects &amp; Architectures</h2>
+          <p class="lede">
+            All 15 engineered systems — from CUDA Graph LLM inference and
+            pure-stdlib Go gateways to governed MCP semantic layers, AI red-teaming,
+            and cloud infrastructure — paired with the exact architecture diagram
+            present in each repository.
+          </p>
+
+          <div class="proj-toolbar">
+            <div class="tabs" role="group" aria-label="View">
+              <button data-v="sel" aria-pressed="false">Selected (6)</button>
+              <button data-v="date" aria-pressed="true">All by Date</button>
+              <button data-v="topic" aria-pressed="false">All by Topic</button>
+            </div>
+            <div class="search-box">
+              <input
+                type="search"
+                id="proj-search"
+                class="search-input"
+                placeholder="Search by repo, tech, benchmark..."
+                aria-label="Search projects"
+              />
+              <span class="proj-count" id="proj-count"></span>
+            </div>
+          </div>
+
+          <div id="list" data-default="date"></div>
+          <a class="back" href="index.html#pubs">← Back to home</a>
+        </section>
+      </div>
+    </main>
+
+    <div class="wrap">
+      <footer>
+        <span>RITTURAJ2004 AT GMAIL DOT COM</span>
+        <span>© 2026 Rituraj Singh</span>
+      </footer>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

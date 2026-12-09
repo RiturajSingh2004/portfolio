@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Writing | Rituraj Singh</title>
+    <meta
+      name="description"
+      content="Technical notes and systems deep-dives by Rituraj Singh on Python/C++ bindings, pybind11, GIL management, and AI engineering."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Geist:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="wrap">
+        <a class="brand" href="index.html">Rituraj Singh<i>.</i></a>
+        <div class="nav-right">
+          <div class="l" id="nl">
+            <a href="index.html#experience">Experience</a>
+            <a href="projects.html">Projects</a>
+            <a href="opensource.html">Open Source</a>
+            <a href="index.html#research">Research</a>
+            <a class="on" href="writing.html">Writing</a>
+            <a href="gallery.html">Gallery</a>
+          </div>
+          <div class="resume-menu" data-resume-menu>
+            <button
+              type="button"
+              class="nav-resume"
+              data-resume-trigger
+              aria-haspopup="menu"
+              aria-expanded="false"
+            >
+              Resume ▾
+            </button>
+          </div>
+          <button
+            type="button"
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-label="Toggle navigation menu"
+            aria-controls="nl"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <main id="top">
+      <div class="wrap">
+        <section class="sec pagehead" id="writing">
+          <div class="eyebrow">All writing</div>
+          <h2 class="big" style="margin-top: 12px">
+            Notes from building things.
+          </h2>
+          <a
+            class="cta"
+            href="https://x.com/ritur4jsingh/articles"
+            target="_blank"
+            rel="noopener"
+            >Read all articles on X <span class="arrow">→</span></a
+          >
+          <div class="wr">
+            <a
+              class="card sage"
+              href="https://x.com/ritur4jsingh/status/2104509594013925628"
+              target="_blank"
+              rel="noopener"
+              ><div>
+                <span class="eyebrow">01</span>
+                <div class="t">
+                  <span>Python + C++</span><span>Article on X</span>
+                </div>
+                <h3>GIL Management</h3>
+                <p>
+                  Explicitly acquiring and releasing the Python Global
+                  Interpreter Lock (<code>py::gil_scoped_release</code>) to
+                  achieve true C++ multithreading.
+                </p>
+              </div>
+              <span class="go">→</span></a
+            >
+            <a
+              class="card ink"
+              href="https://x.com/ritur4jsingh/status/2101954780805640461"
+              target="_blank"
+              rel="noopener"
+              ><div>
+                <span class="eyebrow" style="color: #f08b72">02</span>
+                <div class="t">
+                  <span>Python + C++</span><span>Article on X</span>
+                </div>
+                <h3>NumPy/C++ Integration</h3>
+                <p>
+                  Zero-copy passing of <code>numpy.ndarray</code> memory buffers
+                  into C++ arrays.
+                </p>
+              </div>
+              <span class="go">→</span></a
+            >
+            <a
+              class="card"
+              href="https://x.com/ritur4jsingh/status/2092307117508276429"
+              target="_blank"
+              rel="noopener"
+              ><div>
+                <span class="eyebrow">03</span>
+                <div class="t">
+                  <span>PyTorch + FAISS</span><span>Deep Dive</span>
+                </div>
+                <h3>pybind11 &amp; STL Gotchas</h3>
+                <p>
+                  How PyTorch &amp; FAISS quietly run C++ under Python — and why
+                  <code>std::vector&lt;YourClass&gt;</code> breaks without an
+                  obvious error.
+                </p>
+              </div>
+              <span class="go">→</span></a
+            >
+          </div>
+          <a class="back" href="index.html#writing">← Back to home</a>
+        </section>
+      </div>
+    </main>
+
+    <div class="wrap">
+      <footer>
+        <span>RITTURAJ2004 AT GMAIL DOT COM</span>
+        <span>© 2026 Rituraj Singh</span>
+      </footer>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

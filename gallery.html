@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Gallery | Rituraj Singh</title>
+    <meta
+      name="description"
+      content="Selected photographs, trails, moments, and milestones captured off the terminal by Rituraj Singh."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Geist:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="wrap">
+        <a class="brand" href="index.html">Rituraj Singh<i>.</i></a>
+        <div class="nav-right">
+          <div class="l" id="nl">
+            <a href="index.html#experience">Experience</a>
+            <a href="projects.html">Projects</a>
+            <a href="opensource.html">Open Source</a>
+            <a href="index.html#research">Research</a>
+            <a href="writing.html">Writing</a>
+            <a class="on" href="gallery.html">Gallery</a>
+          </div>
+          <div class="resume-menu" data-resume-menu>
+            <button
+              type="button"
+              class="nav-resume"
+              data-resume-trigger
+              aria-haspopup="menu"
+              aria-expanded="false"
+            >
+              Resume ▾
+            </button>
+          </div>
+          <button
+            type="button"
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-label="Toggle navigation menu"
+            aria-controls="nl"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <main id="top">
+      <div class="wrap">
+        <section class="sec pagehead gal-head" id="gallery">
+          <div class="eyebrow">Visual Journal · 12 Frames</div>
+          <h1 class="gal-title">
+            Off the terminal, <em>through the lens.</em>
+          </h1>
+          <p class="lede">
+            A quiet roll of favorite frames — from glass-walled silhouettes,
+            misty bamboo steps, and a sleepy afternoon cat to early martial-arts
+            milestones and campuses along the way. Click any photograph to view
+            at full resolution.
+          </p>
+
+          <div class="gal-toolbar">
+            <div class="tabs" role="group" aria-label="Filter gallery frames">
+              <button type="button" data-gal-filter="all" aria-pressed="true">
+                All (12)
+              </button>
+              <button
+                type="button"
+                data-gal-filter="featured"
+                aria-pressed="false"
+              >
+                Spotlight (4)
+              </button>
+              <button
+                type="button"
+                data-gal-filter="archive"
+                aria-pressed="false"
+              >
+                More Frames (8)
+              </button>
+            </div>
+            <span class="gal-hint">Click any frame · ← → to browse</span>
+          </div>
+
+          <!-- ========== SPOTLIGHT EXHIBITION (4 FOCUSED IMAGES) ========== -->
+          <div class="gal-section" data-gal-group="featured">
+            <div class="gal-sec-head">
+              <span class="eyebrow">Curated Spotlight · 01 — 04</span>
+              <span class="gal-sec-note">Featured Frames</span>
+            </div>
+
+            <!-- Row 1: 4:3 Landscape (upinthesky) + 3:4 Portrait (meowmeow) — exact height match -->
+            <div class="gal-bento gal-bento-a">
+              <figure
+                class="gal-card gal-feat"
+                data-gal-item
+                data-src="gallery/upinthesky.jpeg"
+                data-title="Up in the Sky"
+                data-caption="Fighter jet silhouette suspended beneath soaring glass grids and cloud."
+                data-index="01"
+                tabindex="0"
+                role="button"
+                aria-label="View Up in the Sky full size"
+              >
+                <div class="gal-frame" style="aspect-ratio: 4 / 3">
+                  <img
+                    src="gallery/upinthesky.jpeg"
+                    alt="Fighter jet silhouette suspended inside a glass atrium against the sky"
+                  />
+                  <span class="gal-badge">01 · Spotlight</span>
+                  <span class="gal-zoom-pill">Expand ⤢</span>
+                </div>
+                <figcaption class="gal-meta">
+                  <div>
+                    <h3>Up in the Sky</h3>
+                    <p>Suspended silhouette beneath soaring glass &amp; cloud</p>
+                  </div>
+                  <span class="gal-tag">Architecture</span>
+                </figcaption>
+              </figure>
+
+              <figure
+                class="gal-card gal-feat"
+                data-gal-item
+                data-src="gallery/meowmeow.jpeg"
+                data-title="Meow Meow"
+                data-caption="Quiet ginger loaf catching a slow afternoon breeze under dappled leaves."
+                data-index="02"
+                tabindex="0"
+                role="button"
+                aria-label="View Meow Meow full size"
+              >
+                <div class="gal-frame" style="aspect-ratio: 3 / 4">
+                  <img
+                    src="gallery/meowmeow.jpeg"
+                    alt="Sleepy ginger cat loafing peacefully on a chair surrounded by greenery"
+                  />
+                  <span class="gal-badge">02 · Spotlight</span>
+                  <span class="gal-zoom-pill">Expand ⤢</span>
+                </div>
+                <figcaption class="gal-meta">
+                  <div>
+                    <h3>Meow Meow</h3>
+                    <p>Quiet afternoon loaf under dappled leaves</p>
+                  </div>
+                  <span class="gal-tag">Stillness</span>
+                </figcaption>
+              </figure>
+            </div>
+
+            <!-- Row 2: 3:4 Portrait (trail) + 1.37 Landscape (karatekidcert) — exact height match -->
+            <div class="gal-bento gal-bento-b">
+              <figure
+                class="gal-card gal-feat"
+                data-gal-item
+                data-src="gallery/trail.jpeg"
+                data-title="The Trail"
+                data-caption="Rain-slicked stone stairway disappearing into misty bamboo in Tirupati."
+                data-index="03"
+                tabindex="0"
+                role="button"
+                aria-label="View The Trail full size"
+              >
+                <div class="gal-frame" style="aspect-ratio: 3 / 4">
+                  <img
+                    src="gallery/trail.jpeg"
+                    alt="Misty stone trail winding through a bamboo forest in Tirupati with stacked stone cairns"
+                  />
+                  <span class="gal-badge">03 · Spotlight</span>
+                  <span class="gal-zoom-pill">Expand ⤢</span>
+                </div>
+                <figcaption class="gal-meta">
+                  <div>
+                    <h3>The Trail</h3>
+                    <p>Wet stone steps disappearing into misty bamboo in Tirupati</p>
+                  </div>
+                  <span class="gal-tag">Nature</span>
+                </figcaption>
+              </figure>
+
+              <figure
+                class="gal-card gal-feat gal-archival"
+                data-gal-item
+                data-src="gallery/karatekidcert.jpeg"
+                data-title="7th Kyu · Green Belt Certificate"
+                data-caption="All India Goju Ryu Karate-Do Federation grade promotion certificate — Patna, Nov 2016."
+                data-index="04"
+                tabindex="0"
+                role="button"
+                aria-label="View Karate Green Belt Certificate full size"
+              >
+                <div class="gal-frame gal-frame-cert" style="aspect-ratio: 1600 / 1171">
+                  <img
+                    src="gallery/karatekidcert.jpeg"
+                    alt="All India Goju Ryu Karate Do Federation 7th Kyu Green Belt certificate awarded to Rituraj Singh"
+                  />
+                  <span class="gal-badge">04 · Spotlight</span>
+                  <span class="gal-zoom-pill">Expand ⤢</span>
+                </div>
+                <figcaption class="gal-meta">
+                  <div>
+                    <h3>7th Kyu · Green Belt</h3>
+                    <p>All India Goju Ryu Karate-Do Federation · Patna, 2016</p>
+                  </div>
+                  <span class="gal-tag">Milestone</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- ========== CURATED ARCHIVE (REMAINING 8 GALLERY IMAGES) ========== -->
+          <div class="gal-section gal-archive-wrap" data-gal-group="archive">
+            <div class="gal-sec-head">
+              <span class="eyebrow">More Frames · 05 — 12</span>
+              <span class="gal-sec-note">Places, Campuses &amp; Light</span>
+            </div>
+
+            <!-- Row 1: Om Mani Padme Hum, Google Gemini 4 Sprint, Down on the Ground, IIT Madras -->
+            <div class="gal-strip gal-strip-a">
+              <figure
+                class="gal-card gal-compact"
+                data-gal-item
+                data-src="gallery/ommanipadmehum.jpeg"
+                data-title="Om Mani Padme Hum"
+                data-caption="Golden sanctuaries beneath intricate hand-painted Tibetan ceiling mandalas."
+                data-index="05"
+                tabindex="0"
+                role="button"
+                aria-label="View Om Mani Padme Hum full size"
+              >
+                <div class="gal-frame" style="aspect-ratio: 4 / 3">
+                  <img
+                    src="gallery/ommanipadmehum.jpeg"
+                    alt="Golden Buddha statues beneath vibrant painted mandala ceilings"
+                    loading="lazy"
+                  />
+                  <span class="gal-zoom-pill">Expand ⤢</span>
+                </div>
+                <figcaption class="gal-meta">
+                  <div>
+                    <h3>Om Mani Padme Hum</h3>
+                    <p>Golden sanctuary &amp; painted mandalas</p>
+                  </div>
+                  <span class="gal-num">05</span>
+                </figcaption>
+              </figure>
+
+              <figure
+                class="gal-card gal-compact"
+                data-gal-item
+                data-src="gallery/googleevent.jpeg"
+                data-title="Google · Gemini 4 Sprint"
+                data-caption="Gemini 4 Sprint event day beneath the living-moss Google wall."
+                data-index="06"
+                tabindex="0"
+                role="button"
+                aria-label="View Google Gemini 4 Sprint event photo full size"
+              >
+                <div class="gal-frame" style="aspect-ratio: 3 / 4">
+                  <img
+                    src="gallery/googleevent.jpeg"
+                    alt="Rituraj Singh at the Gemini 4 Sprint event beneath the illuminated Google moss wall"
+                    loading="lazy"
+                  />
+                  <span class="gal-zoom-pill">Expand ⤢</span>
+                </div>
+                <figcaption class="gal-meta">
+                  <div>
+                    <h3>Google Event</h3>
+                    <p>Gemini 4 Sprint · DeepMind &amp; Cloud</p>
+                  </div>
+                  <span class="gal-num">06</span>
+                </figcaption>
+              </figure>
+
+              <figure
+                class="gal-card gal-compact"
+                data-gal-item
+                data-src="gallery/downontheground.jpeg"
+                data-title="Down on the Ground"
+                data-caption="Vintage propeller aircraft resting quietly in a dusk garden courtyard."
+                data-index="07"
+                tabindex="0"
+                role="button"
+                aria-label="View Down on the Ground aircraft photo full size"
+              >
+                <div class="gal-frame" style="aspect-ratio: 3 / 4">
+                  <img
+                    src="gallery/downontheground.jpeg"
+                    alt="Propeller aircraft grounded in a landscaped courtyard at dusk"
+                    loading="lazy"
+                  />
+                  <span class="gal-zoom-pill">Expand ⤢</span>
+                </div>
+                <figcaption class="gal-meta">
+                  <div>
+                    <h3>Down on the Ground</h3>
+                    <p>Dusk courtyard &amp; grounded propeller</p>
+                  </div>
+                  <span class="gal-num">07</span>
+                </figcaption>
+              </figure>
+
+              <figure
+                class="gal-card gal-compact"
+                data-gal-item
+                data-src="gallery/iitm.jpeg"
+                data-title="IIT Madras"
+                data-caption="Night visit at the iconic Indian Institute of Technology Madras gate."
+                data-index="08"
+                tabindex="0"
+                role="button"
+                aria-label="View IIT Madras gate photo full size"
+              >
+                <div class="gal-frame" style="aspect-ratio: 1498 / 924">
+                  <img
+                    src="gallery/iitm.jpeg"
+                    alt="Rituraj Singh in front of the illuminated Indian Institute of Technology Madras main gate"
+                    loading="lazy"
+                  />
+                  <span class="gal-zoom-pill">Expand ⤢</span>
+                </div>
+                <figcaption class="gal-meta">
+                  <div>
+                    <h3>IIT Madras</h3>
+                    <p>Evening at the main campus gate</p>
+                  </div>
+                  <span class="gal-num">08</span>
+                </figcaption>
+              </figure>
+            </div>
+
+            <!-- Row 2: Two Souls, Tarmac & Palms, Balcony Garden, Sacred Grounds -->
+            <div class="gal-strip gal-strip-b">
+              <figure
+                class="gal-card gal-compact"
+                data-gal-item
+                data-src="gallery/2souls.jpeg"
+                data-title="Two Souls"
+                data-caption="Rain-slicked evening lights and quiet reflections outside the Student Activity Centre."
+                data-index="09"
+                tabindex="0"
+                role="button"
+                aria-label="View Two Souls full size"
+              >
+                <div class="gal-frame" style="aspect-ratio: 3 / 4">
+                  <img
+                    src="gallery/2souls.jpeg"
+                    alt="Two silhouettes walking down a rain-soaked campus path at night"
+                    loading="lazy"
+                  />
+                  <span class="gal-zoom-pill">Expand ⤢</span>
+                </div>
+                <figcaption class="gal-meta">
+                  <div>
+                    <h3>Two Souls</h3>
+                    <p>Rain-washed night campus walkway</p>
+                  </div>
+                  <span class="gal-num">09</span>
+                </figcaption>
+              </figure>
+
+              <figure
+                class="gal-card gal-compact"
+                data-gal-item
+                data-src="gallery/jettt.jpeg"
+                data-title="Tarmac &amp; Palms"
+                data-caption="Sunlit Indian Air Force fighter jet framed by towering palms and afternoon flare."
+                data-index="10"
+                tabindex="0"
+                role="button"
+                aria-label="View Tarmac and Palms fighter jet photo full size"
+              >
+                <div class="gal-frame" style="aspect-ratio: 3 / 4">
+                  <img
+                    src="gallery/jettt.jpeg"
+                    alt="Sunlit fighter jet parked amidst palm trees"
+                    loading="lazy"
+                  />
+                  <span class="gal-zoom-pill">Expand ⤢</span>
+                </div>
+                <figcaption class="gal-meta">
+                  <div>
+                    <h3>Tarmac &amp; Palms</h3>
+                    <p>Sun-flared fighter jet display</p>
+                  </div>
+                  <span class="gal-num">10</span>
+                </figcaption>
+              </figure>
+
+              <figure
+                class="gal-card gal-compact"
+                data-gal-item
+                data-src="gallery/garden.jpeg"
+                data-title="Balcony Garden"
+                data-caption="Golden afternoon light among blooming terracotta pots."
+                data-index="11"
+                tabindex="0"
+                role="button"
+                aria-label="View Balcony Garden portrait full size"
+              >
+                <div class="gal-frame" style="aspect-ratio: 3 / 4">
+                  <img
+                    src="gallery/garden.jpeg"
+                    alt="Candid sunlit portrait in a yellow kurta surrounded by potted balcony plants"
+                    loading="lazy"
+                  />
+                  <span class="gal-zoom-pill">Expand ⤢</span>
+                </div>
+                <figcaption class="gal-meta">
+                  <div>
+                    <h3>Balcony Garden</h3>
+                    <p>Afternoon sun &amp; blooming pots</p>
+                  </div>
+                  <span class="gal-num">11</span>
+                </figcaption>
+              </figure>
+
+              <figure
+                class="gal-card gal-compact"
+                data-gal-item
+                data-src="gallery/gods.jpeg"
+                data-title="Sacred Grounds"
+                data-caption="Bright cumulus skies over a vibrant garden pathway of shrines."
+                data-index="12"
+                tabindex="0"
+                role="button"
+                aria-label="View Sacred Grounds photo full size"
+              >
+                <div class="gal-frame" style="aspect-ratio: 4 / 3">
+                  <img
+                    src="gallery/gods.jpeg"
+                    alt="Stone pathway leading to colorful statues under a bright blue sky"
+                    loading="lazy"
+                  />
+                  <span class="gal-zoom-pill">Expand ⤢</span>
+                </div>
+                <figcaption class="gal-meta">
+                  <div>
+                    <h3>Sacred Grounds</h3>
+                    <p>Blue skies &amp; temple garden path</p>
+                  </div>
+                  <span class="gal-num">12</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <a class="back" href="index.html">← Back to home</a>
+        </section>
+      </div>
+    </main>
+
+    <div class="wrap">
+      <footer>
+        <span>RITTURAJ2004 AT GMAIL DOT COM</span>
+        <span>© 2026 Rituraj Singh</span>
+      </footer>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
