@@ -475,10 +475,10 @@ function stars() {
 (function () {
   const t = document.querySelector("[data-typing]"),
     ph = [
-      "I engineer low-latency LLM inference engines in PyTorch & C++.",
-      "I build prefix-aware Go gateways and Raft consensus stores.",
-      "I ship certification-gated MCP semantic layers & hybrid RAG.",
-      "I harden agentic AI with OWASP/ATLAS red-teaming & OPA gates.",
+      "Building LLM serving tools and AI systems in Python, Go & C++.",
+      "Working on backend services, gateways, and cloud infrastructure.",
+      "Researching inference tokenomics, model bias, and eval harnesses.",
+      "Exploring MCP tooling, retrieval pipelines, and AI safety checks.",
     ];
   if (!t) return;
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
